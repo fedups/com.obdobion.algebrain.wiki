@@ -1,5 +1,7 @@
 ##### Numeric
 
+* `trunc` [[Numeric Function Trunc]]
+
 * `round` [[Numeric Function Round]]
 
 * `alpha` [[Numeric Function Alpha]]
@@ -45,8 +47,6 @@
 * `if` [[Boolean Function If]]
 
 ##### String
-
-* `trunc` [[String Function Trunc]]
 
 * `match` [[String Function Match]]
 
