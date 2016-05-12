@@ -1,1 +1,1 @@
-Returns the trigonometric cosine of an angle. 
+Returns the trigonometric cosine of an angle in radians. 
