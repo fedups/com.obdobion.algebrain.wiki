@@ -68,7 +68,7 @@
 
 * `trim` [[String Function Trim]]
 
-* `indexOf` [[String Function StringIndexOf]]
+* `indexOf` [[String Function IndexOf]]
 
 * `toString` [[String Function ToString]]
 
