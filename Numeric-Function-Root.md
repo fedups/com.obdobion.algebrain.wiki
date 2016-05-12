@@ -1,0 +1,1 @@
+10 ^ (log10(number) / number)
