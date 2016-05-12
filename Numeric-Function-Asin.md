@@ -1,0 +1,1 @@
+Returns the arc sine of a value; the returned angle is in the range -pi/2 through pi/2.
