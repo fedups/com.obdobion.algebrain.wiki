@@ -1,1 +1,3 @@
+`number = min(number...)`
+
 Returns the smaller of several double values. That is, the result is the value closer to negative infinity. If the arguments have the same value, the result is that same value. Unlike the numerical comparison operators, this method considers negative zero to be strictly smaller than positive zero. If one argument is positive zero and the other is negative zero, the result is negative zero.
