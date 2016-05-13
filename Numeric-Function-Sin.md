@@ -1,1 +1,3 @@
-Returns the trigonometric sine of an angle in radians.
+`number = sin(degrees)`
+
+Returns the trigonometric sine of an angle.
