@@ -1,1 +1,1 @@
-`boolean = anything = anything`
+`boolean := anything = anything`
