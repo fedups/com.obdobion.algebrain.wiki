@@ -1,18 +1,5 @@
 ##### Numeric
 
-* `trunc` [[Numeric Function Trunc]]
-
-* `round` [[Numeric Function Round]]
-
-* `alpha` [[Numeric Function Alpha]]
-
-* `max` [[Numeric Function Max]]
-
-* `min` [[Numeric Function Min]]
-
-* `sin` [[Numeric Function Sin]]
-
-* `tan` [[Numeric Function Tan]]
 
 * `abs` [[Numeric Function Abs]]
 
@@ -20,63 +7,78 @@
 
 * `acotan` [[Numeric Function Acotan]]
 
+* `alpha` [[Numeric Function Alpha]]
+
 * `asin` [[Numeric Function Asin]]
 
 * `atan` [[Numeric Function Atan]]
+
+* `cbrt` [[Numeric Function CubeRoot]]
 
 * `cos` [[Numeric Function Cos]]
 
 * `deg` [[Numeric Function RadsToDegrees]]
 
+* `log10` [[Numeric Function Log10]]
+
+* `log` [[Numeric Function Log]]
+
+* `max` [[Numeric Function Max]]
+
+* `min` [[Numeric Function Min]]
+
 * `rad` [[Numeric Function DegreesToRads]]
 
 * `root` [[Numeric Function Root]]
 
+* `round` [[Numeric Function Round]]
+
+* `sin` [[Numeric Function Sin]]
+
 * `sqrt` [[Numeric Function Sqrt]]
 
-* `cbrt` [[Numeric Function CubeRoot]]
+* `tan` [[Numeric Function Tan]]
 
-* `log` [[Numeric Function Log]]
-
-* `log10` [[Numeric Function Log10]]
+* `trunc` [[Numeric Function Trunc]]
 
 ##### Boolean
 
-* `not` [[Boolean Function Not]]
-
 * `if` [[Boolean Function If]]
 
+* `not` [[Boolean Function Not]]
+
 ##### String
+
+
+* `cat` [[String Function Cat]]
+
+* `empty` [[String Function Empty]]
+
+* `indexOf` [[String Function IndexOf]]
+
+* `isempty` [[String Function Empty]]
+
+* `lcase` [[String Function LowerCase]]
+
+* `length` [[String Function Length]]
+
+* `ltrim` [[String Function LTrim]]
 
 * `match` [[String Function Match]]
 
 * `matches` [[String Function Match]]
 
-* `empty` [[String Function Empty]]
-
-* `isempty` [[String Function Empty]]
-
-* `cat` [[String Function Cat]]
-
-* `length` [[String Function Length]]
-
-* `substr` [[String Function Substr]]
+* `metaphone` [[String Function Metaphone]]
 
 * `rtrim` [[String Function RTrim]]
 
-* `ltrim` [[String Function LTrim]]
-
-* `trim` [[String Function Trim]]
-
-* `indexOf` [[String Function IndexOf]]
+* `substr` [[String Function Substr]]
 
 * `toString` [[String Function ToString]]
 
+* `trim` [[String Function Trim]]
+
 * `ucase` [[String Function UpCase]]
-
-* `lcase` [[String Function LowerCase]]
-
-* `metaphone` [[String Function Metaphone]]
 
 ##### Date
 
@@ -84,8 +86,8 @@
 
 ##### Rates
 
-* `rate` [[Rate Function FlatRate]]
-
 * `bandedrate` [[Rate Function BandedRate]]
+
+* `rate` [[Rate Function FlatRate]]
 
 * `tieredrate` [[Rate Function TieredRate]]
