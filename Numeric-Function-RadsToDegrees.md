@@ -1,3 +1,3 @@
-`radians = rad(degrees)`
+`degrees = deg(radians)`
 
 rads * (180 / PI)
