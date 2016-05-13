@@ -1,0 +1,1 @@
+`metaphoneString = metaphone(string)`
