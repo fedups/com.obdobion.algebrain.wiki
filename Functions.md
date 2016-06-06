@@ -41,6 +41,8 @@
 
 * `trunc` [[Numeric Function Trunc]]
 
+* `toString` [[String Function ToString]]
+
 ##### Boolean
 
 * `if` [[Boolean Function If]]
@@ -73,8 +75,6 @@
 * `rtrim` [[String Function RTrim]]
 
 * `substr` [[String Function Substr]]
-
-* `toString` [[String Function ToString]]
 
 * `toHex` [[String Function toHex]]
 
