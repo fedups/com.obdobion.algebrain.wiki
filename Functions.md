@@ -41,7 +41,7 @@
 
 * `trunc` [[Numeric Function Trunc]]
 
-* `toString` [[String Function ToString]]
+* `toString` [[Numeric Function ToString]]
 
 ##### Boolean
 
