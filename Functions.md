@@ -76,6 +76,12 @@
 
 * `toString` [[String Function ToString]]
 
+* `toHex` [[String Function toHex]]
+
+* `toInt` [[String Function toInt]]
+
+* `toFloat` [[String Function toFloat]]
+
 * `trim` [[String Function Trim]]
 
 * `ucase` [[String Function UpCase]]
