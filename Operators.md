@@ -15,6 +15,7 @@
  *   [>= Greater than or Equal](#notLessThan)
 *   [Assignment](#assignmentOperators)
  *   [:= Assignment](#assignment)
+ *   [; Chaining](#chaining)
 *   [Boolean](#booleanOperators)
  *   [&& And](#and)
  *   [|| Or](#or)
@@ -47,6 +48,7 @@
 `remainder := numerator % divisor`
 
 <h1 id="comparisonOperators">Comparison</h1>
+Whenever two things are compared the result is a boolean.
 
 <h2 id="equal">= Equal</h2>
 `boolean := anything = anything`
@@ -59,6 +61,7 @@
 
 <h2 id="notGreaterThan"><= Less than or Equal</h2>
 This is also known as "not greater than".
+
 `boolean := number <= number`
 
 <h2 id="lessThan">< Less than</h2>
@@ -66,12 +69,21 @@ This is also known as "not greater than".
 
 <h2 id="notLessThan">>= Greater than or Equal</h2>
 This is also known as "not less than".
+
 `boolean := number >= number`
 
 <h1 id="assignmentOperators">Assignment</h1>
+The assignment operator is sometimes confused with the equals comparison operator.  Remember that there is a : when you are assigning a result to a variable.
 
 <h2 id="assignment">:= Assignment</h2>
+Assigning the result of some equation to a variable.  This variable can then be used in other parts of the equation.  See the topic on chaining for ideas on how and why to use the assignment operator.
+
 `result := anything`
+
+<h2 id="chaining">; Chaining</h2>
+Multiple equations can be chained together with e semi-colon.  They will be executed in order from left to right.  In this example the variable is assigned to a value and then it is used in the second equation.
+
+`myVariable := 4; myVariable * 2`
 
 <h1 id="booleanOperators">Boolean</h1>
 
