@@ -1,4 +1,8 @@
-The syntax of an operator is <left part> <operator> <right part>.  There is one exception to this in the factorial operator where there is no right part.
+The syntax of an operator is `<left part> <operator> <right part>` as in `4 / 2`.  There is one exception to this in the factorial operator where there is no right part.
+
+Multiplication is assumed when no operator is found but one is expected.  These seems natural when you have something like this `2(4 / 8)` and expect 4.  This is the same as `2 * (4 / 8)`, the `*` is assumed.
+
+There is usually no need add extra spaces.  `4 / 2` is the same as `4/2`.  However, care needs to be taken so that Algebrain understands if you are meaning subtraction or using a negative number.  The rule is that a minus sign immediately followed by a number is considered to be a negative sign.  `4 - 2` is 2.  But `4-2` is -8.  The reason that the value is -8 is that the the minus sign is considered to make it a negative 2 (-2).  And because then there is no operator it is assumed that you want `4 * -2`.  The lesson here is that you need spaces after a minus sign if you want subtraction.
 
 <h2>List of all Operators by Type</h2>
 *   [Numeric](#numericOperators)
