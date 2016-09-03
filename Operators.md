@@ -4,7 +4,7 @@
  *   [/ Divide](#divide)
  *   [+ Add](#add)
  *   [- Subtract](#subtract)
- *   [% Remainder Division](#mod)
+ *   [Remainder Division](#mod)
  *   [! Factorial](#factorial)
 *   [Comparison](#comparisonOperators)
  *   [= Equal](#equal)
@@ -45,7 +45,7 @@
 `remainder := numerator % divisor`
 
 <h2 id="factorial">Factorial</h2>
-`remainder := numerator % divisor`
+`factorial := number!`
 
 <h1 id="comparisonOperators">Comparison</h1>
 Whenever two things are compared the result is a boolean.
