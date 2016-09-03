@@ -1,1 +1,1 @@
-See [[Functions], [Operations], and [Constants].
+See [[Functions]], [[Operators]], and [[Constants]].
