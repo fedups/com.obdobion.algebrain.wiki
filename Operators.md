@@ -24,3 +24,5 @@
  *   [!~|](#xnor)
 
 <h1 id="numericOperators">Numeric Operators</h1>
+<h2 id="power">Power</h2>
+`number := number ^ power`
