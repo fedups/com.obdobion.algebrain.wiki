@@ -4,16 +4,16 @@
  *   [/ Divide](#divide)
  *   [+ Add](#add)
  *   [- Subtract](#subtract)
- *   [% Remainder Division](#mod)
+ *   [% Remainder](#mod)
  *   [! Factorial](#factorial)
 *   [Comparison](#comparisonOperators)
  *   [= Equal](#equal)
  *   [!= Not Equal](#notEqual)
- *   [> Greater than](#greaterThan)
+ *   [> Greaterthan](#greaterThan)
  *   [<= Less than or Equal](#notGreaterThan)
  *   [< Less than](#lessThan)
  *   [>= Greater than or Equal](#notLessThan)
-*   [Assignment](#assignmentOperators)
+*   [Assignment](#assOps)
  *   [:= Assignment](#assignment)
  *   [; Chaining](#chaining)
 *   [Boolean](#booleanOperators)
@@ -72,7 +72,7 @@ This is also known as "not less than".
 
 `boolean := number >= number`
 
-<h1 id="assignmentOperators">Assignment</h1>
+<h1 id="assOps">Assignment</h1>
 The assignment operator is sometimes confused with the equals comparison operator.  Remember that there is a : when you are assigning a result to a variable.
 
 <h2 id="assignment">Assignment</h2>
