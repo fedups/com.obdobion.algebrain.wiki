@@ -1,1 +1,0 @@
-`number = bandedrate(tableName, baseAmount)`
