@@ -1,1 +1,0 @@
-`number = tieredRate(baseAmount, tableName)`
