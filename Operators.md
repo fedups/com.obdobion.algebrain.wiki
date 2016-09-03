@@ -4,7 +4,7 @@
  *   [/ Divide](#divide)
  *   [+ Add](#add)
  *   [- Subtract](#subtract)
- *   [% Remainder](#mod)
+ *   [% Remainder Division](#mod)
  *   [! Factorial](#factorial)
 *   [Comparison](#comparisonOperators)
  *   [= Equal](#equal)
