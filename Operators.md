@@ -1,5 +1,3 @@
-<h1 >Operators</h1>
-
 The syntax of an operator is <left part> <operator> <right part>.  There is one exception to this in the factorial operator where there is no right part.
 
 <h2>List of all Operators by Type</h2>
