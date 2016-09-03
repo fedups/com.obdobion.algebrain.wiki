@@ -1,15 +1,9 @@
-How do I use this?  For starters, remember your algebra days.  These are examples of how an equation looks for algebrain.
+## Where can you get Algebrain?
 
-`sin(20) + sin(30)`
+Algebrain has been developed as a Maven application and can be incorporated into your application by adding a dependency to your POM.xml file.  See the "Maven Central" link below to get the dependency information for the specific release you are interested.
 
-`match('ABC123XYZ', 'abc', true)`
+Algebrain is a JAR file and can be included in any non-Maven project by downloading just that artifact and putting it in your classpath.
 
-`sqrt(9)`
+## Where do you start?
 
-`3 / 4 + 1 / 4`  which is different than `3 / (4 + 1) / 4`
-
-And of course functions can be nested: `sqrt(sin(3 / 4 + 1 / 4))` and `not(empty(match('ABC123XYZ', 'abc', true)))`.
-
-Then multiple equations can be "chained" together.
-
-`a:=3; b:=4; c := sqrt(a^2 + b^2)`
+Once you have the jar file associated with your application you can access the `Equ` class found in the Algebrain jar.  I might just refer you to the JavaDocs at this point for all of the details but I will cover the most important ones here.
