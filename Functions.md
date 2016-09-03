@@ -1,5 +1,3 @@
-<h1>Functions</h1>
-
 The syntax of a function is a function name followed by parameters in parentheses.  The result is then made available at that point in the equation.  For example: the square root of 16 is 4, it is written like this `4 = sqrt(16)`.  This results in the value true because the [[Operators#equal]] causes 4 to be compared to the result of the function.
 
 Multiple parameters in a function are separated by commas.  `max(1, 2, 3)` would evaluate to 3.
