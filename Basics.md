@@ -6,4 +6,4 @@ Algebrain is a JAR file and can be included in any non-Maven project by download
 
 ## Where do you start?
 
-Once you have the jar file associated with your application you can access the `Equ` class found in the Algebrain jar.  I might just refer you to the JavaDocs at this point for all of the details but I will cover the most important ones here.
+Once you have the jar file associated with your application you can access the `Equ` class found in the Algebrain jar.  I might just refer you to the [JavaDocs](http://fedups.github.io/com.obdobion.algebrain/) at this point for all of the details but I will cover the most important ones here.
