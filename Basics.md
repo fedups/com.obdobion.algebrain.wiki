@@ -10,7 +10,7 @@ Once you have the jar file associated with your application you can access the `
 
 `long myResult = (long)Equ.evaluate("11 * 7");`
 
-That'w pretty much it to get started.  Replace the `"11 * 7"`with something that makes sense to your application and cast the results accordingly.  If the equation evaluates to a long then leave it as I have it.  But if it is a floating point then cast it to a `double`.  Equ will not return `int` or `float`, just the longer ones.   This is a list of all of the types that can be returned.
+That's pretty much it to get started.  Replace the `"11 * 7"`with something that makes sense to your application and cast the results accordingly.  If the equation evaluates to a long then leave it as I have it.  But if it is a floating point then cast it to a `double`.  Equ will not return `int` or `float`, just the longer ones.   This is a list of all of the types that can be returned.
 
 - Long
 - Double
