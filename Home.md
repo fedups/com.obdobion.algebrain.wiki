@@ -4,4 +4,4 @@ Once, a very long time ago, I sat at the desk in my bedroom.  Before me I had a 
 
 Then I had a job at a startup company that doesn't exist anymore.  My task was to write insurance software for them.  And in that software they needed to have a free-form equation processor.  I used my experience and my memory to craft what I had written down on paper years before.  This was step two in getting to Algebrain.  Step 3 had to do with that company releasing my code to me so that I could create open-source out of it.
 
-I rewrote some parts of it and also added a bunch of functions.  I hope this software finds a home in your application.  I hope to hear the stories of where Algebrain goes from here.
+I rewrote some parts of it and also added a bunch of functions.  I hope this software finds a home in your application I get hear the stories of where Algebrain goes from here.
