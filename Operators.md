@@ -31,84 +31,84 @@ There is usually no need add extra spaces.  `4 / 2` is the same as `4/2`.  Howev
  *   [~| Xor](#xor)
  *   [!~| XNor](#xnor)
 
-<h2 id="numericOperators">Numeric Operators</h2>
+<h2 name="numericOperators">Numeric Operators</h2>
 
-<h3 id="power">Power</h3>
+<h3 name="power">Power</h3>
 `number := number ^ power`
 
-<h3 id="multiply">Multiply</h3>
+<h3 name="multiply">Multiply</h3>
 `number := number * number`
 
-<h3 id="divide">Divide</h3>
+<h3 name="divide">Divide</h3>
 `number := number / number`
 
-<h3 id="add">Add</h3>
+<h3 name="add">Add</h3>
 `number := number + number`
 
-<h3 id="subtract">Subtract</h3>
+<h3 name="subtract">Subtract</h3>
 `number := number - number`
 
-<h3 id="mod">Remainder division</h3>
+<h3 name="mod">Remainder division</h3>
 `remainder := numerator % divisor`
 
-<h3 id="factorial">Factorial</h3>
+<h3 name="factorial">Factorial</h3>
 `factorial := number!`
 
-<h2 id="comparisonOperators">Comparison</h2>
+<h2 name="comparisonOperators">Comparison</h2>
 Whenever two things are compared the result is a boolean.
 
-<h3 id="equal">Equal</h3>
+<h3 name="equal">Equal</h3>
 `boolean := anything = anything`
 
-<h3 id="notEqual">Not Equal</h3>
+<h3 name="notEqual">Not Equal</h3>
 `boolean := anything != anything`
 
-<h3 id="greaterThan">Greater than</h3>
+<h3 name="greaterThan">Greater than</h3>
 `boolean := number > number`
 
-<h3 id="notGreaterThan">Less than or Equal</h3>
+<h3 name="notGreaterThan">Less than or Equal</h3>
 This is also known as "not greater than".
 
 `boolean := number <= number`
 
-<h3 id="lessThan">Less than</h3>
+<h3 name="lessThan">Less than</h3>
 `boolean := number < number`
 
-<h3 id="notLessThan">Greater than or Equal</h3>
+<h3 name="notLessThan">Greater than or Equal</h3>
 This is also known as "not less than".
 
 `boolean := number >= number`
 
-<h2 id="assOps">Assignment</h2>
+<h2 name="assOps">Assignment</h2>
 The assignment operator is sometimes confused with the equals comparison operator.  Remember that there is a : when you are assigning a result to a variable.
 
-<h3 id="assignment">Assignment</h3>
+<h3 name="assignment">Assignment</h3>
 Assigning the result of some equation to a variable.  This variable can then be used in other parts of the equation.  See the topic on chaining for ideas on how and why to use the assignment operator.
 
 `result := anything`
 
-<h3 id="chaining">Chaining</h3>
+<h3 name="chaining">Chaining</h3>
 Multiple equations can be chained together with e semi-colon.  They will be executed in order from left to right.  In this example the variable is assigned to a value and then it is used in the second equation.
 
 `myVariable := 4; myVariable * 2`
 
-<h2 id="booleanOperators">Boolean</h2>
+<h2 name="booleanOperators">Boolean</h2>
 
-<h3 id="and">And</h3>
+<h3 name="and">And</h3>
 `boolean := boolean && boolean`
 
-<h3 id="or">Or</h3>
+<h3 name="or">Or</h3>
 `boolean := boolean || boolean`
 
-<h3 id="nand">Nand</h3>
+<h3 name="nand">Nand</h3>
 `boolean := boolean !& boolean`
 
-<h3 id="nor">Nor</h3>
+<h3 name="nor">Nor</h3>
 `boolean := boolean ~| boolean`
 
-<h3 id="xor">Xor</h3>
+<h3 name="xor">Xor</h3>
 `boolean := boolean >~| boolean`
 
-<h3 id="xnor">XNor</h3>
+<h3 name="xnor">XNor</h3>
 `boolean := boolean !~| boolean`
 
