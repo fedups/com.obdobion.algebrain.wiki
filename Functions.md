@@ -2,7 +2,7 @@ The syntax of a function is a function name followed by parameters in parenthese
 
 Multiple parameters in a function are separated by commas.  `max(1, 2, 3)` would evaluate to 3.
 
-A function can be used anywhere a number or literal can be used.  'sqrt (abs(-16))` shows that a function can be embedded within another function.
+A function can be used anywhere a number or literal can be used.  `sqrt (abs(-16))` shows that a function can be embedded within another function.
 
 <h2>List of all Functions by Type</h2>
 *  [Numeric](#numericFunctions)
