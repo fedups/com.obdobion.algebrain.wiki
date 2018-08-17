@@ -1,6 +1,0 @@
-* [[Home]]
-* [[Basics]]
-* [[Syntax]]
-  * [[Functions]]
-  * [[Operators]]
-  * [[Constants]]
